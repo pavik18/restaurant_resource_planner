@@ -1,0 +1,81 @@
+{
+  "mu": 3.004694520025316,
+  "hour_effect": {
+    "11": -0.5039863155819542,
+    "12": 0.5204686746031167,
+    "13": 0.5928325297945889,
+    "14": -0.2774944609773087,
+    "15": -0.9703401597010033,
+    "16": -0.7734035978889401,
+    "17": -0.005190824320587819,
+    "18": 0.4825333474749522,
+    "19": 0.5788231875427203,
+    "20": 0.6625455443057631,
+    "21": 0.27770762741623106,
+    "22": -0.4550700427729107
+  },
+  "dow_effect": {
+    "0": -0.16635397547487263,
+    "1": -0.16394349189710228,
+    "2": 0.06905299362550033,
+    "3": -0.25719020742743426,
+    "4": 0.4036710605562526,
+    "5": 0.18588148629513518,
+    "6": 0.058307644217196156
+  },
+  "weather_effect": {
+    "cloudy": 0.26897684328665655,
+    "clear": 0.33429646857217693,
+    "rain": -0.1941317039683333,
+    "storm": -0.27971609799582303
+  },
+  "holiday_effect": -0.30145517969579616,
+  "promo_effect": 0.20618119787935563,
+  "counts": {
+    "mu:None": 3,
+    "hour_effect:19": 3,
+    "dow_effect:5": 3,
+    "weather_effect:rain": 3
+  },
+  "history": [
+    {
+      "date": "2026-06-06",
+      "hour": 19,
+      "dow": 5,
+      "weather": "rain",
+      "is_holiday": false,
+      "is_promo": false,
+      "predicted": 68.4,
+      "actual": 45.0,
+      "reason": "unexpected storm",
+      "abs_error": 23.4,
+      "pct_error": 52.0
+    },
+    {
+      "date": "2026-06-13",
+      "hour": 19,
+      "dow": 5,
+      "weather": "rain",
+      "is_holiday": false,
+      "is_promo": false,
+      "predicted": 65.1,
+      "actual": 58.0,
+      "reason": "light rain, better than expected",
+      "abs_error": 7.1,
+      "pct_error": 12.2
+    },
+    {
+      "date": "2026-06-20",
+      "hour": 19,
+      "dow": 5,
+      "weather": "rain",
+      "is_holiday": false,
+      "is_promo": false,
+      "predicted": 63.0,
+      "actual": 60.0,
+      "reason": "close to prediction now",
+      "abs_error": 3.0,
+      "pct_error": 5.0
+    }
+  ]
+}

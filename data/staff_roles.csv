@@ -1,0 +1,9 @@
+role,station,covers_per_staff_per_hour,min_staff_on_shift
+server,floor,14,2
+bartender,bar,40,1
+line_cook,hot_line,18,2
+line_cook,cold_line,25,1
+dishwasher,dish_pit,45,1
+host,front_of_house,60,1
+expo,pass,35,0
+manager,floor,999,1

@@ -1,0 +1,8 @@
+# The core system is intentionally dependency-free (pure Python 3.10+
+# standard library: csv, json, math, dataclasses, argparse) so it runs
+# anywhere with zero install friction and the learning-rule math is fully
+# auditable without digging through a third-party ML library.
+#
+# pytest is only needed if you want to run the test suite via `pytest`
+# rather than `python tests/test_convergence.py` directly.
+pytest>=7.0
